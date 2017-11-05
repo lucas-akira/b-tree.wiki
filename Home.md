@@ -38,6 +38,8 @@
 1. Quando estiver satisfeito com as alterações feitas, realizar _commit_ (alteração no projeto remoto):
     + Adicione os arquivos a serem modificados/adicionados com `git add <caminho até o arquivo alterado>`
     + Use `git add .` para adicionar todos os arquivos alterados (exceto os ignorados)
-    + Com todos os arquivos adicionados, aplique `git commit -m "<summary>"`, onde <summary> é um breve resumo das alterações feitas
+    + Com todos os arquivos adicionados, aplique `git commit -m "<summary>"`
+    + _Summary_ é um breve resumo das suas alterações feitas no projeto e é extremamente recomendado ao realizar um _commit_
+    + Geralmente o _Summary_ é escrito em inglês e os verbos são utilizados no presente (ex: _Add README.md_ ao invés de _Added README.md_)
 1. Para aplicar de vez suas alterações no remoto, digite `git push`. Será pedido seu usuário e senha do GitHub antes de prosseguir
     + Note que é possível dar vários _commits_ antes de dar um _push_
